@@ -1,5 +1,5 @@
 ---
-name: WindowShine Modernist Glasshouse
+name: High Wind Services LLC Modernist Glasshouse
 description: Minimalist architectural precision, clean editorial grid, high-contrast framing, and bold typography for Charlotte exterior residential window cleaning.
 colors:
   primary: "#0284c7"
@@ -55,7 +55,7 @@ components:
     backgroundColor: "{colors.primary-hover}"
 ---
 
-# WindowShine — Modernist Glasshouse Design System
+# High Wind Services LLC — Modernist Glasshouse Design System
 
 ## 1. Aesthetic Thesis & Visual Language
 The Modernist Glasshouse aesthetic rejects clutter, blue gradient clichés, and commodity handyman templates. It treats exterior residential glass cleaning through the lens of modern architectural clarity:

@@ -16,7 +16,7 @@ Homeowners and residential property managers in Charlotte, NC and surrounding ar
 
 ## Product Purpose
 
-WindowShine delivers exterior-only residential window cleaning, exterior screen washing, and sill wipe-downs in Charlotte, NC. The website exists to generate appointments and inquiries through clear communication, an interactive before-and-after demonstration, and a straightforward, zero-friction estimate request form.
+High Wind Services LLC delivers exterior-only residential window cleaning, exterior screen washing, and sill wipe-downs in Charlotte, NC. The website exists to generate appointments and inquiries through clear communication, an interactive before-and-after demonstration, and a straightforward, zero-friction estimate request form.
 
 ## Positioning
 
@@ -37,7 +37,7 @@ Charlotte homeowners browsing on phones or laptops, seeking clear windows after 
 
 ## Brand Commitments
 
-- Brand Name: WindowShine
+- Brand Name: High Wind Services LLC
 - Service Region: Charlotte, NC and Greater Mecklenburg County
 - Tone: Dependable, crisp, direct, neighborly, professional
 

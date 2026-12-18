@@ -24,9 +24,9 @@ import { GOOGLE_SHEET_WEBHOOK_URL } from './config';
 
 // Anti-bot phone protection: Segments assembled on client to prevent scraper harvesting
 const PHONE_PARTS = {
-  area: '704',
-  prefix: '819',
-  suffix: '2045',
+  area: '919',
+  prefix: '438',
+  suffix: '3451',
 };
 
 // Non-breaking hyphen (\u2011) ensures phone number never breaks across lines
@@ -91,7 +91,7 @@ export default function App() {
     }
 
     setIsSubmitting(true);
-    const generatedId = 'WS-' + Math.floor(100000 + Math.random() * 900000);
+    const generatedId = 'HWS-' + Math.floor(100000 + Math.random() * 900000);
     setRefId(generatedId);
 
     const payload = {
@@ -183,7 +183,7 @@ export default function App() {
 
   const reviews = [
     {
-      quote: "With Charlotte's pine pollen every spring, our high second-story windows were coated in a thick yellow haze. WindowShine completed the exterior while we were at work—gates were latched when we returned, and the glass clarity was immaculate.",
+      quote: "With Charlotte's pine pollen every spring, our high second-story windows were coated in a thick yellow haze. High Wind Services LLC completed the exterior while we were at work—gates were latched when we returned, and the glass clarity was immaculate.",
       author: 'Sarah M.',
       neighborhood: 'Myers Park, Charlotte',
       rating: 5
@@ -207,25 +207,25 @@ export default function App() {
       
       {/* Modernist Glasshouse Header */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4 xl:gap-6">
           
           {/* Brand Identity */}
-          <a href="#" className="flex items-center gap-3 group shrink-0">
-            <div className="w-10 h-10 rounded-lg bg-navy-950 flex items-center justify-center text-skycraft-400 border border-navy-800 transition-colors group-hover:border-skycraft-500">
+          <a href="#" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+            <div className="w-10 h-10 rounded-lg bg-navy-950 flex items-center justify-center text-skycraft-400 border border-navy-800 transition-colors group-hover:border-skycraft-500 shrink-0">
               <Sparkles className="w-5 h-5 text-skycraft-300" />
             </div>
             <div>
-              <div className="text-xl font-extrabold tracking-tight text-navy-950 font-display flex items-center gap-0.5">
-                Window<span className="text-skycraft-600">Shine</span>
+              <div className="text-base sm:text-lg xl:text-xl font-extrabold tracking-tight text-navy-950 font-display whitespace-nowrap">
+                High Wind <span className="text-skycraft-600">Services</span> <span className="text-xs font-bold text-slate-400 tracking-wide">LLC</span>
               </div>
-              <p className="text-[10px] font-bold tracking-widest text-slate-400 uppercase">
+              <p className="text-[10px] font-bold tracking-widest text-slate-400 uppercase whitespace-nowrap">
                 Charlotte Exterior Residential Glass
               </p>
             </div>
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-7 text-sm font-semibold text-slate-700">
             <a href="#standards" className="hover:text-navy-950 transition-colors whitespace-nowrap">
               Standards
             </a>
@@ -451,7 +451,7 @@ export default function App() {
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-clean bg-slate-900">
                 <img
                   src="/images/hero-cleaner.jpg"
-                  alt="WindowShine specialist cleaning exterior residential home windows on ladder in Charlotte"
+                  alt="High Wind Services LLC specialist cleaning exterior residential home windows on ladder in Charlotte"
                   className="w-full h-[460px] sm:h-[520px] object-cover object-center"
                 />
                 
@@ -491,178 +491,9 @@ export default function App() {
                 Interior view through freshly washed exterior glass — natural daylight unobstructed by seasonal pollen or rain film.
               </span>
               <span className="font-mono text-slate-400 shrink-0">
-                WindowShine Residential Detail
+                High Wind Services LLC Residential Detail
               </span>
             </div>
-          </div>
-
-        </div>
-      </section>
-
-      {/* The WindowShine Standards (Obsidian Grid Panes) */}
-      <section id="standards" className="py-16 sm:py-24 bg-navy-950 text-white border-b border-navy-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
-          <div className="max-w-3xl mb-14 space-y-3">
-            <div className="text-xs font-mono uppercase tracking-widest text-skycraft-400">
-              Work Ethics & Service Protocol
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-white">
-              The WindowShine Standards.
-            </h2>
-            <p className="text-base text-slate-300 max-w-2xl">
-              No sales games or fine print. Just disciplined, dependable exterior window cleaning delivered by local professionals who treat your property with complete care.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-navy-800 border border-navy-800 rounded-2xl overflow-hidden">
-            {standards.map((s) => (
-              <div
-                key={s.index}
-                className="bg-navy-950 p-8 sm:p-10 flex flex-col justify-between space-y-6 hover:bg-navy-900/60 transition-colors"
-              >
-                <div className="space-y-4">
-                  <div className="text-4xl font-extrabold font-mono text-skycraft-400">
-                    {s.index}
-                  </div>
-                  <h3 className="text-xl font-bold font-display text-white">
-                    {s.title}
-                  </h3>
-                  <p className="text-sm text-slate-300 leading-relaxed">
-                    {s.desc}
-                  </p>
-                </div>
-                <div className="pt-4 border-t border-navy-800/80">
-                  <span className="text-xs font-mono text-amberlight-400 flex items-center gap-1.5">
-                    <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
-                    {s.meta}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-        </div>
-      </section>
-
-      {/* Why Charlotte Homeowners Love Exterior-Only (4-Pane Minimalist Grid) */}
-      <section id="why-exterior" className="py-16 sm:py-24 bg-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
-          <div className="max-w-3xl mb-14 space-y-3">
-            <div className="text-xs font-mono uppercase tracking-widest text-skycraft-600">
-              Exterior-Only Focus
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-navy-950 font-display tracking-tight">
-              Why Charlotte Homeowners Prefer Exterior-Only.
-            </h2>
-            <p className="text-base text-slate-600">
-              We focus 100% on outside glass, exterior screens, and outside frames. Here is why local homeowners choose this hassle-free model:
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            
-            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
-              <div className="text-xs font-mono font-bold text-skycraft-600">
-                [ 01 ]
-              </div>
-              <h3 className="text-base font-bold text-navy-950">
-                Never Wait Around At Home
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Go to work, run errands, or take the kids to practice. You never need to block off four hours of your day waiting for a technician inside your house.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
-              <div className="text-xs font-mono font-bold text-skycraft-600">
-                [ 02 ]
-              </div>
-              <h3 className="text-base font-bold text-navy-950">
-                Zero Indoor Footprint
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                No strangers walking through bedrooms, no moving plants or blinds off interior sills, and zero stress for indoor cats and dogs.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
-              <div className="text-xs font-mono font-bold text-skycraft-600">
-                [ 03 ]
-              </div>
-              <h3 className="text-base font-bold text-navy-950">
-                Tackles 95% of Grime
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Charlotte’s yellow spring pine pollen, highway road dust, spider webs, and rain streaks accumulate on the exterior pane. Clearing the outside delivers immediate clarity.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
-              <div className="text-xs font-mono font-bold text-skycraft-600">
-                [ 04 ]
-              </div>
-              <h3 className="text-base font-bold text-navy-950">
-                Effortless Seasonal Care
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Most Charlotte homeowners book an exterior wash each spring and autumn. An easy, routine refresh that keeps glass sparkling year-round.
-              </p>
-            </div>
-
-          </div>
-
-        </div>
-      </section>
-
-      {/* Neighbor Testimonials (Editorial Pull-Quote Layout) */}
-      <section id="reviews" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
-          <div className="max-w-3xl mb-14 space-y-3">
-            <div className="text-xs font-mono uppercase tracking-widest text-skycraft-600">
-              Community Feedback
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-navy-950 font-display tracking-tight">
-              Verified Charlotte Homeowner Reviews.
-            </h2>
-            <p className="text-base text-slate-600">
-              Honest work builds real reputation. Here is what local property owners say about WindowShine:
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {reviews.map((r, i) => (
-              <div
-                key={i}
-                className="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between space-y-6"
-              >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="flex text-amberlight-500">
-                      {[...Array(r.rating)].map((_, s) => (
-                        <Star key={s} className="w-4 h-4 fill-amberlight-500" />
-                      ))}
-                    </div>
-                    <Quote className="w-5 h-5 text-slate-300" />
-                  </div>
-                  <p className="text-sm sm:text-base text-slate-700 leading-relaxed italic">
-                    "{r.quote}"
-                  </p>
-                </div>
-                <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
-                  <div>
-                    <div className="font-bold text-navy-950 text-sm">{r.author}</div>
-                    <div className="text-xs text-skycraft-700 font-medium flex items-center gap-1 mt-0.5">
-                      <MapPin className="w-3 h-3 text-skycraft-500" />
-                      {r.neighborhood}
-                    </div>
-                  </div>
-                  <span className="text-[10px] font-mono text-slate-400 uppercase">Verified</span>
-                </div>
-              </div>
-            ))}
           </div>
 
         </div>
@@ -852,6 +683,175 @@ export default function App() {
         </div>
       </section>
 
+      {/* The High Wind Services LLC Standards (Obsidian Grid Panes) */}
+      <section id="standards" className="py-16 sm:py-24 bg-navy-950 text-white border-b border-navy-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div className="max-w-3xl mb-14 space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-skycraft-400">
+              Work Ethics & Service Protocol
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-white">
+              The High Wind Services LLC Standards.
+            </h2>
+            <p className="text-base text-slate-300 max-w-2xl">
+              No sales games or fine print. Just disciplined, dependable exterior window cleaning delivered by local professionals who treat your property with complete care.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-navy-800 border border-navy-800 rounded-2xl overflow-hidden">
+            {standards.map((s) => (
+              <div
+                key={s.index}
+                className="bg-navy-950 p-8 sm:p-10 flex flex-col justify-between space-y-6 hover:bg-navy-900/60 transition-colors"
+              >
+                <div className="space-y-4">
+                  <div className="text-4xl font-extrabold font-mono text-skycraft-400">
+                    {s.index}
+                  </div>
+                  <h3 className="text-xl font-bold font-display text-white">
+                    {s.title}
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    {s.desc}
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-navy-800/80">
+                  <span className="text-xs font-mono text-amberlight-400 flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
+                    {s.meta}
+                  </span>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* Why Charlotte Homeowners Love Exterior-Only (4-Pane Minimalist Grid) */}
+      <section id="why-exterior" className="py-16 sm:py-24 bg-white border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div className="max-w-3xl mb-14 space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-skycraft-600">
+              Exterior-Only Focus
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-navy-950 font-display tracking-tight">
+              Why Charlotte Homeowners Prefer Exterior-Only.
+            </h2>
+            <p className="text-base text-slate-600">
+              We focus 100% on outside glass, exterior screens, and outside frames. Here is why local homeowners choose this hassle-free model:
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
+              <div className="text-xs font-mono font-bold text-skycraft-600">
+                [ 01 ]
+              </div>
+              <h3 className="text-base font-bold text-navy-950">
+                Never Wait Around At Home
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Go to work, run errands, or take the kids to practice. You never need to block off four hours of your day waiting for a technician inside your house.
+              </p>
+            </div>
+
+            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
+              <div className="text-xs font-mono font-bold text-skycraft-600">
+                [ 02 ]
+              </div>
+              <h3 className="text-base font-bold text-navy-950">
+                Zero Indoor Footprint
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                No strangers walking through bedrooms, no moving plants or blinds off interior sills, and zero stress for indoor cats and dogs.
+              </p>
+            </div>
+
+            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
+              <div className="text-xs font-mono font-bold text-skycraft-600">
+                [ 03 ]
+              </div>
+              <h3 className="text-base font-bold text-navy-950">
+                Tackles 95% of Grime
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Charlotte’s yellow spring pine pollen, highway road dust, spider webs, and rain streaks accumulate on the exterior pane. Clearing the outside delivers immediate clarity.
+              </p>
+            </div>
+
+            <div className="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3 hover:border-slate-300 transition-colors">
+              <div className="text-xs font-mono font-bold text-skycraft-600">
+                [ 04 ]
+              </div>
+              <h3 className="text-base font-bold text-navy-950">
+                Effortless Seasonal Care
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Most Charlotte homeowners book an exterior wash each spring and autumn. An easy, routine refresh that keeps glass sparkling year-round.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      {/* Neighbor Testimonials (Editorial Pull-Quote Layout) */}
+      <section id="reviews" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div className="max-w-3xl mb-14 space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-skycraft-600">
+              Community Feedback
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-navy-950 font-display tracking-tight">
+              Verified Charlotte Homeowner Reviews.
+            </h2>
+            <p className="text-base text-slate-600">
+              Honest work builds real reputation. Here is what local property owners say about High Wind Services LLC:
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {reviews.map((r, i) => (
+              <div
+                key={i}
+                className="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between space-y-6"
+              >
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between">
+                    <div className="flex text-amberlight-500">
+                      {[...Array(r.rating)].map((_, s) => (
+                        <Star key={s} className="w-4 h-4 fill-amberlight-500" />
+                      ))}
+                    </div>
+                    <Quote className="w-5 h-5 text-slate-300" />
+                  </div>
+                  <p className="text-sm sm:text-base text-slate-700 leading-relaxed italic">
+                    "{r.quote}"
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+                  <div>
+                    <div className="font-bold text-navy-950 text-sm">{r.author}</div>
+                    <div className="text-xs text-skycraft-700 font-medium flex items-center gap-1 mt-0.5">
+                      <MapPin className="w-3 h-3 text-skycraft-500" />
+                      {r.neighborhood}
+                    </div>
+                  </div>
+                  <span className="text-[10px] font-mono text-slate-400 uppercase">Verified</span>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
       {/* Service Coverage Grid */}
       <section id="coverage" className="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -958,7 +958,7 @@ export default function App() {
                   <Sparkles className="w-4 h-4" />
                 </div>
                 <div className="text-lg font-extrabold text-white font-display">
-                  Window<span className="text-skycraft-400">Shine</span>
+                  High Wind <span className="text-skycraft-400">Services</span> <span className="text-xs font-bold text-slate-400 tracking-wide">LLC</span>
                 </div>
               </div>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
@@ -1020,7 +1020,7 @@ export default function App() {
 
           <div className="pt-8 border-t border-navy-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
             <div>
-              © {new Date().getFullYear()} WindowShine Charlotte. All rights reserved.
+              © {new Date().getFullYear()} High Wind Services LLC. All rights reserved.
             </div>
             <div className="font-mono text-[11px] text-slate-600">
               Modernist Glasshouse Edition

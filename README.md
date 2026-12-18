@@ -1,8 +1,8 @@
-# WindowShine — Charlotte Exterior Residential Window Cleaning
+# High Wind Services LLC — Charlotte Exterior Residential Window Cleaning
 
 > Crystal-clear windows. Pure Carolina light.
 
-WindowShine is a modern, high-performance website for an exterior residential window cleaning service serving Charlotte, NC and surrounding communities (Myers Park, Ballantyne, Dilworth, SouthPark, Lake Norman, Matthews, Waxhaw, and more).
+High Wind Services LLC is a modern, high-performance website for an exterior residential window cleaning service serving Charlotte, NC and surrounding communities (Myers Park, Ballantyne, Dilworth, SouthPark, Lake Norman, Matthews, Waxhaw, and more).
 
 Designed and crafted using **IMPECCABLE** design standards:
 - **100% Exterior Focused**: No interior intrusion, no need for the homeowner to be home.
@@ -24,7 +24,7 @@ Designed and crafted using **IMPECCABLE** design standards:
 
 ## 🚀 Local Development
 
-To run WindowShine locally:
+To run High Wind Services LLC locally:
 
 ```bash
 # Install dependencies
